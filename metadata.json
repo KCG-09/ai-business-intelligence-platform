@@ -1,0 +1,6 @@
+{
+  "name": "AI Business Intelligence Platform",
+  "description": "Enterprise-grade AI BI Platform with CSV/XLSX ingestion, data profiling, real ML analytics, forecasting, customer segmentation, churn prediction, and Ask Your Data AI analyst.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
