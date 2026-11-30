@@ -1,12 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+**AI Business Intelligence Platform**
+AI Business Intelligence Platform is a web application for exploring business data and identifying useful trends. Upload datasets to view key metrics, profile columns, and analyze customer and sales patterns.
 
-# Run and deploy your AI Studio app
 
-This contains everything you need to run your app locally.
+**Features**
+- Interactive dashboard with business KPIs and charts
+- Dataset upload, profiling, and data cleaning
+- Sales forecasting and anomaly detection
+- RFM customer segmentation and churn risk analysis
+- Ask Data assistant with optional Google Gemini integration
+- User authentication and audit logs
 
-View your app in AI Studio: https://ai.studio/apps/c17e7aa5-69e4-4b3c-84d7-3b9ccb7fdd8d
+- 
+**Technology**
+React, TypeScript, Vite, Express, PostgreSQL, and a separate FastAPI backend with Python analytics modules.
+
+
+**Getting started**
+Configure the required environment variables in a local .env file using .env.example as a template, then install dependencies and start the app:
 
 ## Run Locally
 
@@ -14,7 +24,7 @@ View your app in AI Studio: https://ai.studio/apps/c17e7aa5-69e4-4b3c-84d7-3b9cc
 
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+   `npm install
+   `
+2. Run the app:
    `npm run dev`
